@@ -1,0 +1,2 @@
+import { EssayWorkspace } from "@/components/essay-workspace";
+export default function EssayPage() { return <main className="content"><div className="eyebrow">Treinar · redação</div><h1 className="page-title">Escreva, revise, preserve seu original.</h1><p className="page-lead">O editor mantém versões imutáveis e marcações por trecho, usando a rubrica Vunesp/TJSP oficial quando ela estiver cadastrada.</p><EssayWorkspace /></main>; }

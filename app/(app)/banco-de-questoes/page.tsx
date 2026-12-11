@@ -1,0 +1,2 @@
+import { QuestionBank } from "@/components/question-bank";
+export default function QuestionsPage() { return <main className="content"><div className="eyebrow">Treinar · banco de questões</div><h1 className="page-title">Questões com origem visível.</h1><p className="page-lead">Escolha uma fonte, leia a questão e confirme sua resposta para ver a correção e uma explicação breve.</p><QuestionBank /></main>; }

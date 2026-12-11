@@ -1,0 +1,15 @@
+node_modules
+.next*
+.git
+.vercel
+.env*
+work
+coverage
+*.log
+*.tsbuildinfo
+__pycache__
+data/incoming
+data/incoming_pdfs
+data/reports
+data/private
+tests

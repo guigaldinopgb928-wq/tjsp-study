@@ -1,0 +1,2 @@
+import {MemoryGames} from "@/components/memory-games";
+export default async function GamesPage({searchParams}:{searchParams:Promise<{revisar?:string}>}){const params=await searchParams;return <main className="content"><div className="eyebrow">Praticar · memorização</div><h1 className="page-title">Treine. Lembre. Tente de novo.</h1><p className="page-lead">Três formas de recuperar o conteúdo da memória, entender os erros e voltar melhor na próxima rodada.</p><MemoryGames initialReviewOnly={params.revisar === "1"} /></main>;}

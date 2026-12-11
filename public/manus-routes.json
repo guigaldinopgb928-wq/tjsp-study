@@ -1,0 +1,26 @@
+{
+  "routes": [
+    { "path": "/", "title": "TJ-SP Study" },
+    { "path": "/login", "title": "Acesso privado" },
+    { "path": "/app", "title": "Início" },
+    { "path": "/dashboard", "title": "Início" },
+    { "path": "/biblioteca", "title": "Biblioteca" },
+    { "path": "/aulas", "title": "Aulas gratuitas" },
+    { "path": "/mapas", "title": "Mapas mentais" },
+    { "path": "/flashcards", "title": "Flashcards" },
+    { "path": "/banco-de-questoes", "title": "Banco de questões" },
+    { "path": "/simulados", "title": "Simulados e provas" },
+    { "path": "/redacao", "title": "Redação" },
+    { "path": "/caderno-de-erros", "title": "Caderno de erros" },
+    { "path": "/radar", "title": "Radar Vunesp" },
+    { "path": "/desempenho", "title": "Meu desempenho" },
+    { "path": "/plano", "title": "Meu plano" },
+    { "path": "/tutor", "title": "Tutor IA" },
+    { "path": "/teste-tecnico", "title": "Teste técnico isolado" },
+    { "path": "/simulados/:id", "title": "Tentativa" },
+    { "path": "/simulados/:id/resultados", "title": "Resultado da tentativa" },
+    { "path": "/configuracoes", "title": "Configurações" },
+    { "path": "/diagnostico", "title": "Diagnóstico" },
+    { "path": "/admin/importacoes", "title": "Importações" }
+  ]
+}

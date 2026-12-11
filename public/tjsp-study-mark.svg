@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">TJ-SP Study</title>
+  <desc id="desc">Marcador de página abstrato em azul petróleo</desc>
+  <rect width="128" height="128" rx="28" fill="#102a43"/>
+  <path d="M38 25h16v78H38zM74 25h16v78H74z" fill="#176b87"/>
+  <path d="M58 25h12v78H58z" fill="#7ac4d7"/>
+  <path d="M38 25h52" stroke="#fff" stroke-opacity=".9" stroke-width="5" stroke-linecap="round"/>
+</svg>
